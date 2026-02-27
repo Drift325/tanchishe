@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>贪吃蛇游戏</title>
+<link rel="stylesheet" href="./new_file.css" />
+</head>
+<body>
+    <div id="game-container">
+        <h1>贪吃蛇游戏</h1>
+        <div style="position: relative;">
+            <canvas id="game-board" width="600" height="600"></canvas>
+            <div id="start-screen">
+                <h2>贪吃蛇游戏</h2>
+                <button class="mode-button" id="single-player">单人模式</button>
+                <button class="mode-b
+				utton" id="two-player">双人对抗</button>
+                <p style="margin-top: 30px; color: #ccc;">
+                    单人模式：WASD 控制方向<br>
+                    双人模式：玩家1 WASD+J加速+空格发射毒液，玩家2 方向键++加速+1发射毒液
+                </p>
+            </div>
+            <div id="game-over">
+                <h2>游戏结束</h2>
+                <p>最终得分: <span id="final-score">0</span></p>
+                <button id="restart-button">重新开始</button>
+                <button id="menu-button">返回主菜单</button>
+            </div>
+			<!-- 在 #game-over div 之后添加 -->
+			<div id="pause-screen">
+			    <h2>游戏暂停</h2>
+			    <p>按 ESC 键继续游戏</p>
+			    <button id="resume-button">继续游戏</button>
+			    <button id="pause-menu-button">返回主菜单</button>
+			</div>
+            <div id="player-info"></div>
+        </div>
+        <div id="score">得分: 0</div>
+        <div id="instructions">单人模式：使用 W、A、S、D 键控制方向</div>
+        <div id="venom-info" style="display: none;">玩家1: 空格键发射毒液  玩家2: 数字1键发射毒液 (每2秒一次)</div>
+        <button id="start-button" style="display: none;">开始游戏</button>
+    </div>
+
+    <script src="./new_file.js">
+
+    </script>
+</body>
+</html>
